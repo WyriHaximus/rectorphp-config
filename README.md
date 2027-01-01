@@ -1,6 +1,6 @@
 # RectorPHP Config
 
-RectorPHP configuration tooling and additional rules.
+RectorPHP configuration tooling and extra rules.
 
 ![Continuous Integration](https://github.com/WyriHaximus/rectorphp-config/workflows/Continuous%20Integration/badge.svg)
 [![Latest Stable Version](https://poser.pugx.org/wyrihaximus/rector-config/v/stable.png)](https://packagist.org/packages/wyrihaximus/rector-config)
@@ -17,8 +17,8 @@ composer require wyrihaximus/rector-config --dev
 
 # Usage
 
-A `RectorConfig` is provided with defaults including where `etc`, `examples`, `src`, and `tests` are. It also converts all
-doc tags to attributes that it's aware of.
+This package provides a `RectorConfig` with defaults including where `etc`, `examples`, `src`, and `tests` are. It also
+converts all doc tags to attributes that it's aware of.
 
 ```php
 <?php
@@ -34,7 +34,7 @@ return RectorConfig::configure(dirname(__DIR__, 2));
 
 The MIT License (MIT)
 
-Copyright © 2026 Cees-Jan Kiewiet
+Copyright © 2027 Cees-Jan Kiewiet
 
 <!-- vale proselint.CurlyQuotes = NO -->
 <!-- vale write-good = NO -->
